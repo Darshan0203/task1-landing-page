@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaLaunch - Landing Page</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <nav class="navbar container">
+      <a class="brand" href="#">NovaLaunch</a>
+
+      <button class="menu-btn" id="menuBtn">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+
+        <!-- Dropdown -->
+        <li class="dropdown">
+          <a href="#services" class="drop-btn">Services ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="#features">Web Design</a></li>
+            <li><a href="#features">App Development</a></li>
+            <li><a href="#features">UI/UX</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact" class="btn-nav">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero container" id="home">
+    <div class="hero-content">
+      <h1>Launch Your Next Big Idea Today</h1>
+      <p>
+        NovaLaunch is a modern landing page template for startups, creators,
+        and product launches. Build fast, look premium, convert more users.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#features" class="btn primary">Get Started</a>
+        <a href="#contact" class="btn secondary">Learn More</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <h3>5K+</h3>
+          <p>Users</p>
+        </div>
+        <div class="stat">
+          <h3>120+</h3>
+          <p>Projects</p>
+        </div>
+        <div class="stat">
+          <h3>4.9★</h3>
+          <p>Rating</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="image-card">
+        <h2>🔥 Premium UI</h2>
+        <p>Responsive landing page for your startup.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features container" id="features">
+    <h2 class="section-title">Why Choose NovaLaunch?</h2>
+    <p class="section-subtitle">Clean design. Strong layout. Perfect for pitch.</p>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="icon">⚡</div>
+        <h3>Fast Performance</h3>
+        <p>Optimized layout and clean UI for faster loading websites.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">🎨</div>
+        <h3>Modern UI Design</h3>
+        <p>Beautiful spacing, hover effects and premium typography.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">📱</div>
+        <h3>Fully Responsive</h3>
+        <p>Works perfectly on mobile, tablet, and desktop screens.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">🔒</div>
+        <h3>Trusted & Secure</h3>
+        <p>Professional design that builds trust with your visitors.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact container" id="contact">
+    <h2 class="section-title">Get in Touch</h2>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn primary">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 NovaLaunch. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
